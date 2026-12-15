@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhruv Joshi | Brand Building & Marketing Expert</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Playfair Display for editorial luxury feel -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for crisp icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#090D16',
+                            navy: '#111827',
+                            card: '#161F33',
+                            gold: '#D4AF37',
+                            goldLight: '#F3E5AB',
+                            goldDark: '#AA820A',
+                            accent: '#3B82F6'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom subtle background patterns & print optimization */
+        body {
+            background-color: #090D16;
+            color: #F8FAFC;
+        }
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #AA820A 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gold-border-glow {
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.12);
+        }
+        .hero-pattern {
+            background-image: radial-gradient(rgba(212, 175, 55, 0.12) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+        @media print {
+            body {
+                background-color: #090D16 !important;
+                color: #FFFFFF !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-gold selection:text-brand-dark">
+
+    <!-- Main Brochure Sheet Container -->
+    <main class="max-w-5xl mx-auto my-0 sm:my-8 bg-brand-navy sm:rounded-3xl overflow-hidden shadow-2xl border border-slate-800/80">
+
+        <!-- Top Executive Bar -->
+        <header class="px-6 sm:px-12 py-5 border-b border-slate-800/80 flex flex-col sm:flex-row justify-between items-center gap-3 bg-brand-dark/60">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-yellow-700 flex items-center justify-center text-slate-950 font-serif font-bold text-xl shadow-md">
+                    DJ
+                </div>
+                <div>
+                    <span class="text-xs uppercase tracking-[0.22em] text-amber-400 font-semibold block">Official Service Portfolio</span>
+                    <span class="text-sm text-slate-400">Personal Branding & Performance Growth</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 text-xs font-medium text-slate-300 bg-slate-800/70 px-3.5 py-1.5 rounded-full border border-slate-700/60">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>6+ Years Proven Industry Authority</span>
+            </div>
+        </header>
+
+        <!-- HERO SECTION -->
+        <section class="relative px-6 sm:px-12 py-12 sm:py-16 hero-pattern border-b border-slate-800/80">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                
+                <!-- Left Copy -->
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs sm:text-sm font-medium">
+                        <i class="fa-solid fa-crown text-amber-400"></i>
+                        <span>Brand Building &amp; Marketing Expert</span>
+                    </div>
+
+                    <div>
+                        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-tight">
+                            Dhruv <span class="gold-gradient-text">Joshi</span>
+                        </h1>
+                        <p class="mt-4 text-lg sm:text-xl text-slate-300 leading-relaxed font-light max-w-2xl">
+                            "I help professionals with marketing and to achieve brand recognition in their industry."
+                        </p>
+                    </div>
+
+                    <p class="text-sm sm:text-base text-slate-400 leading-relaxed max-w-2xl">
+                        In a crowded digital landscape, expertise alone isn't enough—visibility and authority win. With over <strong class="text-slate-200">6 years of hands-on growth experience</strong>, I transform industry professionals, coaches, and leaders into recognizable household brands backed by measurable revenue and high-intent leads.
+                    </p>
+
+                    <div class="pt-2 flex flex-wrap gap-3">
+                        <a href="#contact" class="no-print inline-flex items-center gap-2 bg-gradient-to-r from-amber-500 to-yellow-600 hover:from-amber-400 hover:to-yellow-500 text-slate-950 font-bold px-6 py-3.5 rounded-xl transition-all shadow-lg text-sm sm:text-base">
+                            <span>Partner With Me</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#track-record" class="no-print inline-flex items-center gap-2 bg-slate-800/90 hover:bg-slate-800 text-white font-medium px-6 py-3.5 rounded-xl border border-slate-700 transition-all text-sm sm:text-base">
+                            <span>Explore Results</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Executive Monogram / Authority Card -->
+                <div class="lg:col-span-4">
+                    <div class="bg-gradient-to-b from-slate-800/80 to-brand-dark p-6 sm:p-8 rounded-2xl border border-amber-500/30 gold-border-glow text-center relative overflow-hidden">
+                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-amber-500/10 rounded-full blur-2xl"></div>
+                        <div class="w-24 h-24 mx-auto rounded-2xl bg-gradient-to-tr from-amber-600 via-amber-400 to-yellow-200 p-0.5 shadow-xl mb-5">
+                            <div class="w-full h-full bg-brand-dark rounded-2xl flex items-center justify-center">
+                                <span class="font-serif text-3xl font-bold gold-gradient-text">DJ</span>
+                            </div>
+                        </div>
+                        <h2 class="text-xl font-bold text-white">Dhruv Joshi</h2>
+                        <p class="text-xs uppercase tracking-widest text-amber-400 mt-1 font-semibold">Growth &amp; Brand Strategist</p>
+                        
+                        <div class="my-5 border-t border-slate-800"></div>
+                        
+                        <ul class="space-y-2.5 text-left text-xs sm:text-sm text-slate-300">
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-check text-amber-400"></i>
+                                <span>6+ Years Industry Experience</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-check text-amber-400"></i>
+                                <span>Full-Funnel Authority Building</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-check text-amber-400"></i>
+                                <span>High-Ticket Coaching Specialist</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- KEY METRICS & IMPACT (6+ YEARS EXPERIENCE) -->
+        <section id="track-record" class="px-6 sm:px-12 py-12 bg-brand-dark/40 border-b border-slate-800/80">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-2">
+                <div>
+                    <span class="text-xs uppercase tracking-[0.2em] text-amber-400 font-semibold">Proven Track Record</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">6+ Years of Measurable Impact</h2>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-400">Data-backed results delivered across digital ecosystems</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+                <!-- Metric 1: Leads -->
+                <div class="bg-brand-card/90 border border-slate-800 hover:border-amber-500/40 p-6 rounded-2xl transition-all group">
+                    <div class="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-magnet text-lg"></i>
+                    </div>
+                    <div class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">1M+</div>
+                    <div class="text-sm font-semibold text-amber-400 mt-1">Qualified Leads</div>
+                    <p class="text-xs text-slate-400 mt-2 leading-relaxed">High-converting acquisition funnels engineered to capture and nurture target audiences.</p>
+                </div>
+
+                <!-- Metric 2: Revenue -->
+                <div class="bg-brand-card/90 border border-slate-800 hover:border-amber-500/40 p-6 rounded-2xl transition-all group">
+                    <div class="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-indian-rupee-sign text-lg"></i>
+                    </div>
+                    <div class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">₹25M+</div>
+                    <div class="text-sm font-semibold text-emerald-400 mt-1">Generated Revenue</div>
+                    <p class="text-xs text-slate-400 mt-2 leading-relaxed">Direct top-line business growth driven through strategic positioning and conversion campaigns.</p>
+                </div>
+
+                <!-- Metric 3: Followers -->
+                <div class="bg-brand-card/90 border border-slate-800 hover:border-amber-500/40 p-6 rounded-2xl transition-all group">
+                    <div class="w-11 h-11 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-users text-lg"></i>
+                    </div>
+                    <div class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">3M+</div>
+                    <div class="text-sm font-semibold text-blue-400 mt-1">Followers Increased</div>
+                    <p class="text-xs text-slate-400 mt-2 leading-relaxed">Loyal, engaged communities built from the ground up to establish undisputed authority.</p>
+                </div>
+
+                <!-- Metric 4: Views -->
+                <div class="bg-brand-card/90 border border-slate-800 hover:border-amber-500/40 p-6 rounded-2xl transition-all group">
+                    <div class="w-11 h-11 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-eye text-lg"></i>
+                    </div>
+                    <div class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">200M+</div>
+                    <div class="text-sm font-semibold text-purple-400 mt-1">Total Views Achieved</div>
+                    <p class="text-xs text-slate-400 mt-2 leading-relaxed">Massive organic and viral reach that turns experts into recognizable industry leaders.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CORE SKILLSETS & SERVICE PILLARS -->
+        <section class="px-6 sm:px-12 py-12 border-b border-slate-800/80">
+            <div class="mb-8">
+                <span class="text-xs uppercase tracking-[0.2em] text-amber-400 font-semibold">Core Competencies</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">Strategic Skillsets &amp; Services</h2>
+                <p class="text-sm text-slate-400 mt-2 max-w-2xl">An integrated 360-degree marketing approach designed to elevate your brand perception while scaling customer acquisition.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Skill 1: Brand Building -->
+                <div class="p-6 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="p-3 rounded-xl bg-amber-500/10 text-amber-400">
+                                <i class="fa-solid fa-gem text-lg"></i>
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Brand Building</h3>
+                        <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+                            Crafting distinct positioning, compelling brand narratives, and thought-leadership authority that sets you apart as the #1 choice in your niche.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-800/80 text-xs text-amber-400/90 font-medium">
+                        Authority Positioning &bull; Identity &bull; Trust
+                    </div>
+                </div>
+
+                <!-- Skill 2: Social Media Marketing -->
+                <div class="p-6 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="p-3 rounded-xl bg-amber-500/10 text-amber-400">
+                                <i class="fa-solid fa-hashtag text-lg"></i>
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Social Media Marketing</h3>
+                        <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+                            High-retention content engines, viral short-form video strategies, and omnichannel distribution engineered for 200M+ view scale.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-800/80 text-xs text-amber-400/90 font-medium">
+                        Content Strategy &bull; Viral Growth &bull; Community
+                    </div>
+                </div>
+
+                <!-- Skill 3: Lead Generation -->
+                <div class="p-6 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="p-3 rounded-xl bg-amber-500/10 text-amber-400">
+                                <i class="fa-solid fa-filter-circle-dollar text-lg"></i>
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Lead Generation</h3>
+                        <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+                            Predictable inbound for high-intent, sales-ready prospects.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-800/80 text-xs text-amber-400/90 font-medium">
+                        Conversion Funnels &bull; Demand Capture
+                    </div>
+                </div>
+
+                <!-- Skill 4: SEO -->
+                <div class="p-6 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="p-3 rounded-xl bg-amber-500/10 text-amber-400">
+                                <i class="fa-solid fa-magnifying-glass-chart text-lg"></i>
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Search Engine Optimization (SEO)</h3>
+                        <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+                            Dominating search visibility so when clients or media search your industry, your name and brand appear first organically.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-800/80 text-xs text-amber-400/90 font-medium">
+                        Organic Search &bull; Long-Term Discoverability
+                    </div>
+                </div>
+
+                <!-- Skill 5: Data Analysis -->
+                <div class="p-6 rounded-2xl bg-slate-900/80 border border-slate-800 flex flex-col justify-between md:col-span-2 lg:col-span-2">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="p-3 rounded-xl bg-amber-500/10 text-amber-400">
+                                <i class="fa-solid fa-chart-pie text-lg"></i>
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Data Analysis &amp; Growth Optimization</h3>
+                        <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+                            Every creative decision is backed by rigorous analytics. By tracking audience retention, funnel drop-offs, and ROI attribution, I continuously refine campaigns to maximize every rupee spent and scale winning formats.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-800/80 text-xs text-amber-400/90 font-medium">
+                        ROI Attribution &bull; Funnel Diagnostics &bull; Performance Scaling
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MEGA CLIENT SUCCESS SHOWCASE -->
+        <section class="px-6 sm:px-12 py-12 bg-gradient-to-b from-brand-dark/70 to-brand-navy border-b border-slate-800/80">
+            <div class="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
+                <div>
+                    <div class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-amber-400 font-semibold">
+                        <i class="fa-solid fa-trophy"></i>
+                        <span>Mega Client Success</span>
+                    </div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">Trusted by Industry-Leading Coaches</h2>
+                </div>
+                <span class="inline-block self-start md:self-auto px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-semibold">
+                    Niche Spotlight: Coaching Business
+                </span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Client 1: Shivangi Desai -->
+                <div class="relative p-6 sm:p-8 rounded-2xl bg-brand-card border border-amber-500/30 shadow-xl overflow-hidden">
+                    <div class="absolute top-0 right-0 px-4 py-1 bg-amber-500/20 text-amber-300 text-[11px] font-bold uppercase tracking-wider rounded-bl-xl">
+                        Mega Success Story
+                    </div>
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-400 to-amber-700 flex items-center justify-center text-slate-950 font-serif font-bold text-xl shrink-0">
+                            SD
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Shivangi Desai</h3>
+                            <p class="text-xs sm:text-sm text-amber-400 font-medium">Coaching Business &amp; Personal Brand</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Scaled brand authority, massive social media reach, and high-converting lead generation systems to position Shivangi Desai as a premier voice in the coaching industry.
+                    </p>
+                    <div class="mt-5 pt-4 border-t border-slate-800 flex flex-wrap gap-2">
+                        <span class="text-xs bg-slate-800/90 text-slate-300 px-3 py-1 rounded-lg">Brand Scaling</span>
+                        <span class="text-xs bg-slate-800/90 text-slate-300 px-3 py-1 rounded-lg">Audience Growth</span>
+                        <span class="text-xs bg-slate-800/90 text-slate-300 px-3 py-1 rounded-lg">Lead Funnels</span>
+                    </div>
+                </div>
+
+                <!-- Client 2: Sneh Desai -->
+                <div class="relative p-6 sm:p-8 rounded-2xl bg-brand-card border border-amber-500/30 shadow-xl overflow-hidden">
+                    <div class="absolute top-0 right-0 px-4 py-1 bg-amber-500/20 text-amber-300 text-[11px] font-bold uppercase tracking-wider rounded-bl-xl">
+                        Mega Success Story
+                    </div>
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-400 to-amber-700 flex items-center justify-center text-slate-950 font-serif font-bold text-xl shrink-0">
+                            SD
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Sneh Desai</h3>
+                            <p class="text-xs sm:text-sm text-amber-400 font-medium">Coaching Business &amp; Transformation Leader</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Executed high-impact digital marketing, multi-platform visibility, and data-driven growth campaigns driving widespread brand recognition and enrollment momentum.
+                    </p>
+                    <div class="mt-5 pt-4 border-t border-slate-800 flex flex-wrap gap-2">
+                        <span class="text-xs bg-slate-800/90 text-slate-300 px-3 py-1 rounded-lg">Viral Reach</span>
+                        <span class="text-xs bg-slate-800/90 text-slate-300 px-3 py-1 rounded-lg">Market Authority</span>
+                        <span class="text-xs bg-slate-800/90 text-slate-300 px-3 py-1 rounded-lg">Revenue Growth</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CALL TO ACTION / FOOTER -->
+        <footer id="contact" class="px-6 sm:px-12 py-12 bg-brand-dark text-center sm:text-left">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
+                <div class="max-w-xl">
+                    <span class="text-xs uppercase tracking-[0.22em] text-amber-400 font-semibold">Let's Build Your Legacy</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-2">
+                        Ready to Become the Recognized Authority in Your Industry?
+                    </h2>
+                    <p class="text-sm text-slate-400 mt-3 leading-relaxed">
+                        Let's transform your expertise into an unstoppable brand with proven lead generation, organic dominance, and measurable ROI.
+                    </p>
+                </div>
+
+                <div class="w-full lg:w-auto flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0">
+                    <a href="https://wa.me/919408416153" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto justify-center inline-flex items-center gap-2.5 bg-gradient-to-r from-amber-500 to-yellow-600 hover:from-amber-400 hover:to-yellow-500 text-slate-950 font-bold px-7 py-4 rounded-xl transition-all shadow-lg cursor-pointer">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span>Book a Brand Strategy Call</span>
+                    </a>
+                    <div class="text-center text-xs text-slate-400 pt-1">
+                        <strong class="text-slate-200">Dhruv Joshi</strong> &bull; Brand Building &amp; Marketing Expert
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+</body>
+</html>
